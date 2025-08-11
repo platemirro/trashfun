@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>trashfun — anonymous chat</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>trashfun</h1>
+      <div class="nick" id="nick"></div>
+      <button id="regen">Change nickname</button>
+    </header>
+    <main id="messages" aria-live="polite"></main>
+    <form id="form" autocomplete="off">
+      <input id="input" placeholder="Type a message..." maxlength="500" />
+      <button type="submit">Send</button>
+    </form>
+  </div>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
